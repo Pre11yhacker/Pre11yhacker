@@ -1,17 +1,21 @@
 {
- "key": "4659103d",
- "stars": 8,
- "contributions": 130,
- "repos": 6,
+ "key": "531c45dd",
+ "stars": 9,
+ "contributions": 135,
+ "repos": 7,
  "followers": 2,
  "languages": [
+  [
+   "C#",
+   2167736
+  ],
   [
    "C++",
    246560
   ],
   [
    "Python",
-   197382
+   226653
   ]
  ],
  "days": [
@@ -121,14 +125,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 4
  },
  "pins": [
@@ -198,6 +202,15 @@
    "topics": []
   },
   {
+   "name": "hashchat",
+   "url": "https://github.com/Pre11yhacker/hashchat",
+   "text": "private p2p chat, dev - t.me/s1lentpacket",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
    "name": "memory-upgrade",
    "url": "https://github.com/Pre11yhacker/memory-upgrade",
    "text": "skill for your agent to upgrade your memory in project",
@@ -216,12 +229,12 @@
    "topics": []
   },
   {
-   "name": "hashchat",
-   "url": "https://github.com/Pre11yhacker/hashchat",
-   "text": "private p2p chat, dev - t.me/s1lentpacket",
+   "name": "kyro-island",
+   "url": "https://github.com/Pre11yhacker/kyro-island",
+   "text": "windows dynamic island with customization / dev - t.me/s1lentpacket",
    "fork": false,
    "stars": 0,
-   "language": "C++",
+   "language": "C#",
    "topics": []
   }
  ]
