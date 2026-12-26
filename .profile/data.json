@@ -1,7 +1,7 @@
 {
- "key": "531c45dd",
+ "key": "3936675f",
  "stars": 9,
- "contributions": 135,
+ "contributions": 140,
  "repos": 7,
  "followers": 2,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   226653
+   226785
   ]
  ],
  "days": [
@@ -125,7 +125,7 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 10,
     "day": 26,
     "today": true
    }
@@ -155,21 +155,30 @@
    "topics": []
   },
   {
-   "name": "KREST",
-   "url": "https://github.com/Pre11yhacker/KREST",
-   "text": "Open sours AI, made by t.me/s1lentpacket",
-   "fork": false,
-   "stars": 2,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "telegramclient",
    "url": "https://github.com/Pre11yhacker/telegramclient",
    "text": "Telegram UserBot на библиотеке Telethon, автор — s1lentpacket. Предназначен для OSINT/анализа аккаунтов Telegram и автоматизации.",
    "fork": false,
    "stars": 2,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hashchat",
+   "url": "https://github.com/Pre11yhacker/hashchat",
+   "text": "private p2p chat, dev - t.me/s1lentpacket",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "kyro-island",
+   "url": "https://github.com/Pre11yhacker/kyro-island",
+   "text": "windows dynamic island with customization / dev - t.me/s1lentpacket",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
    "topics": []
   }
  ],

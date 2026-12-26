@@ -12,7 +12,9 @@
 
 <a href="https://github.com/Pre11yhacker/Sokrat-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sokrat-skill-dark.svg"><img src="assets/project-sokrat-skill-light.svg" width="49%" alt="Sokrat-skill"></picture></a>&nbsp;<a href="https://github.com/Pre11yhacker/memory-upgrade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-memory-upgrade-dark.svg"><img src="assets/project-memory-upgrade-light.svg" width="49%" alt="memory-upgrade"></picture></a>
 
-<a href="https://github.com/Pre11yhacker/KREST"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-krest-dark.svg"><img src="assets/project-krest-light.svg" width="49%" alt="KREST"></picture></a>&nbsp;<a href="https://github.com/Pre11yhacker/telegramclient"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-telegramclient-dark.svg"><img src="assets/project-telegramclient-light.svg" width="49%" alt="telegramclient"></picture></a>
+<a href="https://github.com/Pre11yhacker/telegramclient"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-telegramclient-dark.svg"><img src="assets/project-telegramclient-light.svg" width="49%" alt="telegramclient"></picture></a>&nbsp;<a href="https://github.com/Pre11yhacker/hashchat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hashchat-dark.svg"><img src="assets/project-hashchat-light.svg" width="49%" alt="hashchat"></picture></a>
+
+<a href="https://github.com/Pre11yhacker/kyro-island"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kyro-island-dark.svg"><img src="assets/project-kyro-island-light.svg" width="49%" alt="kyro-island"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
