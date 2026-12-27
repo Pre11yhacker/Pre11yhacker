@@ -1,6 +1,6 @@
 {
- "key": "9f24323e",
- "stars": 9,
+ "key": "bc4ce420",
+ "stars": 10,
  "contributions": 140,
  "repos": 7,
  "followers": 2,
@@ -153,7 +153,7 @@
    "url": "https://github.com/Pre11yhacker/kyro-island",
    "text": "windows dynamic island with customization / dev - t.me/s1lentpacket",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C#",
    "topics": []
   }
@@ -187,6 +187,15 @@
    "topics": []
   },
   {
+   "name": "kyro-island",
+   "url": "https://github.com/Pre11yhacker/kyro-island",
+   "text": "windows dynamic island with customization / dev - t.me/s1lentpacket",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
+   "topics": []
+  },
+  {
    "name": "hashchat",
    "url": "https://github.com/Pre11yhacker/hashchat",
    "text": "private p2p chat, dev - t.me/s1lentpacket",
@@ -211,15 +220,6 @@
    "fork": false,
    "stars": 1,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "kyro-island",
-   "url": "https://github.com/Pre11yhacker/kyro-island",
-   "text": "windows dynamic island with customization / dev - t.me/s1lentpacket",
-   "fork": false,
-   "stars": 0,
-   "language": "C#",
    "topics": []
   }
  ]
